@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kimjh9868-png.github.io/taeyang-tax/sitemap.xml
